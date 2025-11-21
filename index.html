@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css">
+
+    <title>Frontend Mentor | Tip calculator app</title>
+
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(183, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="./images/logo.svg" alt="logo" class="logo" />
+
+      <section class="section-card">
+
+
+        <div class="card-left">
+          <div class="bill-input">
+            <div class="label-small">
+          <label for="bill">Bill</label>   <small class="hide">Can't be zero</small></div>
+          <input type="text" name="bill" id="bill" placeholder="0"/>
+        <img src="./images/icon-dollar.svg" alt="dollar" id="dollar">
+        </div>
+
+          <div class="select-percentage">
+          <p class="select-tip">Select Tip %</p>
+          <div class="tip-container">
+            <p class="tip_percentage" id="tip1" data-value="0.05">5%</p>
+            <p class="tip_percentage" id="tip2" data-value="0.1">10%</p>
+            <p class="tip_percentage" id="tip3" data-value="0.15">15%</p>
+            <p class="tip_percentage" id="tip4" data-value="0.25">25%</p>
+            <p class="tip_percentage" id="tip5" data-value="0.5">50%</p>
+            <input type="text" name="custom" id="custom" placeholder="Custom" >
+          </div></div>
+          <div class="number-input">
+            <div class="label-small">
+          <label for="number">Number of People</label>
+          <small class="hide">Can't be zero</small></div>
+          <input type="number" name="number" id="number" placeholder="0" min="0"/>
+          <img src="./images/icon-person.svg" alt="person" id="person-icon">
+        </div>
+      </div>
+
+        <div class="card-right">
+          <div class="numbers">
+          <div class="output-item">
+          <div class="amount-person">
+            <p class="tip-amount">Tip Amount</p>
+            <p class="per-person">/ person</p>
+          </div>
+
+          <div class="output" id="output-amount">$0.00</div></div>
+
+          <div class="output-item">
+          <div class="amount-person">
+            <p class="tip-amount">Total</p>
+            <p class="per-person">/ person</p>
+          </div>
+
+          <div class="output" id="output-total">$0.00</div></div></div>
+
+          <button type="submit" class="reset-btn">Reset</button>
+        </div>
+      </section>
+    </main>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by KA.
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
